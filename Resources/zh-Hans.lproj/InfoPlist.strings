@@ -1,0 +1,3 @@
+"NSLocationUsageDescription" = "读取当前 Wi-Fi 名称与 BSSID 以识别接入点切换。WalkFi 不请求地理坐标。";
+"NSLocationWhenInUseUsageDescription" = "读取当前 Wi-Fi 名称与 BSSID 以识别接入点切换。WalkFi 不请求地理坐标。";
+"NSLocalNetworkUsageDescription" = "向你选择的路由器和服务器发送探测，测量延迟和丢包，并可选测试局域网吞吐量。";

@@ -1,0 +1,3 @@
+"NSLocationUsageDescription" = "Identify the connected Wi-Fi network and access point to detect roaming. WalkFi does not request coordinates.";
+"NSLocationWhenInUseUsageDescription" = "Identify the connected Wi-Fi network and access point to detect roaming. WalkFi does not request coordinates.";
+"NSLocalNetworkUsageDescription" = "Measure delay, missing replies and optional throughput to the router and servers you select.";
